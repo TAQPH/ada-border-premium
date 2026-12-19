@@ -3,11 +3,6 @@ Shared helpers for the ADA 2026 project (border premium in Haute-Savoie).
 
 Everything used by more than one stage lives here and is imported
 (Requirement 4.9).
-
-Tool declaration: drafted with Claude (Anthropic), asked to write the project
-paths, the haversine distance, the distance to the nearest border crossing,
-the preparation of the model variables, the evaluation on unseen
-municipalities and the conversion of coordinates to kilometres.
 """
 from pathlib import Path
 

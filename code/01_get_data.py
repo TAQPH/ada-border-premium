@@ -23,9 +23,6 @@ Sources and licences
     https://www.insee.fr/fr/statistiques/8202349
   INSEE census 2021, "mobilites professionnelles", open data
     https://www.insee.fr/fr/statistiques/8205896
-
-Tool declaration: drafted with Claude (Anthropic), asked to write a download
-script for these sources.
 """
 import shutil
 import urllib.error
