@@ -48,4 +48,4 @@ All sources are open data and may be redistributed with attribution.
 
 ## Tools
 
-The tools used for this project are declared in the appendix of the paper.
+I wrote a first version of the code. Claude (Anthropic) then helped me correct it and add the robustness checks. The full declaration is in the appendix of the paper.
