@@ -20,15 +20,15 @@ open each one and run all cells, top to bottom.
 | 1 | `python code/01_get_data.py` | downloads the DVF and INSEE data | files in `data/raw/` |
 | 2 | `code/02_clean.ipynb` | turns DVF into one row per home sold | `data/processed/sales_clean.csv`, `cleaning_log.csv` |
 | 3 | `code/03_features.ipynb` | adds the distance to the border and the municipality data | `data/processed/sales_features.csv` |
-| 4 | `code/04_models.ipynb` | linear regression, random forest, gradient boosting; border effect by year; robustness to the income control | `model_comparison.csv`, `boosting_predictions.csv`, `border_shape.csv`, `border_effect_by_year.csv`, `income_robustness.csv` in `data/processed/` |
+| 4 | `code/04_models.ipynb` | linear regression, random forest, gradient boosting; border effect by year; checks (income control, random splits and placebo, bootstrap) and tests of the four hypotheses | `model_comparison.csv`, `boosting_predictions.csv`, `border_shape.csv`, `border_effect_by_year.csv`, `income_robustness.csv`, `split_stability.csv`, `premium_uncertainty.csv`, `hypotheses.csv` in `data/processed/` |
 | 5 | `code/05_gaussian_process.ipynb` | Gaussian process on the model residuals: map of unexplained prices | `gp_surface.csv`, `gp_by_distance.csv` in `data/processed/` |
-| 6 | `code/06_figures.ipynb` | draws every figure and table of the paper | the five figures in `figures/` |
+| 6 | `code/06_figures.ipynb` | draws the figures and prints the result tables of the paper | five figures in `figures/`: `fig1`, `fig3` and `fig5` are in the paper; `fig2` and `fig4` are extra charts |
 
 `code/helpers.py` holds the functions shared by several steps.
 
 The raw data is included in the repository, so step 1 only checks that the files are there and downloads nothing. Steps 2 to 6 can be run directly.
 
-Running time: about 7 minutes in total on a 2-core machine (about 6 minutes for step 4, under 1 minute for each other step). No resource beyond the Nuvolos workspace is needed.
+Running time: about 22 minutes in total on a 2-core machine (about 21 minutes for step 4, under 1 minute for each other step). No resource beyond the Nuvolos workspace is needed.
 
 ## Data
 
@@ -48,4 +48,4 @@ All sources are open data and may be redistributed with attribution.
 
 ## Tools
 
-The code was drafted with Claude (Anthropic); each file states what the tool was asked to produce. The full declaration is in the appendix of the paper.
+The tools used for this project are declared in the appendix of the paper.
